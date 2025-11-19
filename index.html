@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="assets/css/styles.css">
+
+<div class="home__img-container"><div class="home__img-container">
+<!-- =====BOX ICONS===== -->
+<link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+<title>Portfolio website Azka Al-ghifari suwarman</title>
+
+<style>
+/* ===== tambahan CSS untuk Work scrollable dengan tombol ===== */
+.work__scroll-wrapper {
+    position: relative;
+}
+
+.scroll-container {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 1rem;
+    padding: 1rem 2rem;
+}
+
+.scroll-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.scroll-container::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 4px;
+}
+
+.work__img {
+    flex: 0 0 auto;
+    width: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.work__img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.work__img:hover {
+    transform: scale(1.05);
+}
+
+/* Tombol panah */
+.scroll-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.5);
+    border: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 10;
+    font-size: 1.5rem;
+    transition: background 0.3s;
+}
+
+.scroll-btn:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+.scroll-btn-left {
+    left: 0;
+}
+
+.scroll-btn-right {
+    right: 0;
+}
+</style>
+</head>
+<body>
+<!--===== HEADER =====-->
+<header class="l-header">
+    <nav class="nav bd-grid">
+        <div>
+            <a href="#" class="nav__logo">Azka Al-ghifari suwarman </a>
+        </div>
+
+        <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+                <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+                <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+                <li class="nav__item"><a href="#work" class="nav__link">Work</a></li>
+                <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="nav__toggle" id="nav-toggle">
+            <i class='bx bx-menu'></i>
+        </div>
+    </nav>
+</header>
+
+<main class="l-main">
+    <!--===== HOME =====-->
+    <section class="home bd-grid" id="home">
+        <div class="home__data">
+            <h1 class="home__title">
+                Hi,<br>I’m <span class="home__title-color">Azka</span><br>Web Designer & Otomotif
+            </h1>
+            <a href="#contact" class="button">Contact</a>
+        </div>
+
+        <div class="home__social">
+            <a href="https://instagram.com/azk6049" target="_blank" class="home__social-icon">
+                <i class='bx bxl-instagram'></i>
+            </a>
+            <a href="https://wa.me/6281586780230" target="_blank" class="home__social-icon">
+                <i class='bx bxl-whatsapp'></i>
+            </a>
+            <a href="https://github.com/azkaalghifari1093-rg" target="_blank" class="home__social-icon">
+                <i class='bx bxl-github'></i>
+            </a>
+        </div>
+
+        <div class="home__img">
+            <div class="home__img-container">
+                <svg class="home__blob" viewBox="0 0 479 467" xmlns="http://www.w3.org/2000/svg">
+                    <image class="home__blob-img" x="50" y="60" href="assets/img/poto2.jpg"/>
+                </svg>
+
+                <div class="home__img-overlay">
+                    <a href="https://instagram.com/azk6049" target="_blank" class="home__overlay-icon">
+                        <i class='bx bxl-instagram'></i>
+                    </a>
+                    <a href="https://wa.me/628158678023" target="_blank" class="home__overlay-icon">
+                        <i class='bx bxl-whatsapp'></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--===== ABOUT =====-->
+    <section class="about section " id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about__container bd-grid">
+            <div class="about__img">
+                <img src="assets/img/poto1.jpg" alt="">
+            </div>
+
+            <div>
+                <h2 class="about__subtitle">haii Im azka</h2>
+                <p class="about__text">Azka is an automotive designer who blends creativity and technology in every project. He sees vehicles not merely as a means of transportation, but as works of art that reflect innovation and style. With a passion for continuous innovation, Azka focuses on creating designs that are functional, aesthetic, and futuristic.</p>           
+            </div>                                   
+        </div>
+    </section>
+
+    <!--===== SKILLS =====-->
+    <section class="skills section" id="skills">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills__container bd-grid">          
+            <div>
+                <h2 class="skills__subtitle">Profesional Skills</h2>
+                <p class="skills__text"> I am Azka, possessing expertise in various professional fields, ranging from Network Engineering and System Administration to Automotive Design and Motorcycle Assembly. As a Network Engineer, I am capable of designing, managing, and maintaining computer networks with fast and secure connectivity. As a System Administrator, I have experience managing servers and IT systems, including software installation, monitoring, data backups, and ensuring system security and stability. In the field of Automotive, I focus on vehicle design and modification, combining aesthetics and performance to make vehicles both visually appealing and efficient. Additionally, I am skilled in assembling motorcycles, putting together components from the ground up to ensure precision, safety, and optimal performance.</p>
+
+                <div class="skills__data">
+                    <div class="skills__names">
+                        <i class='bx bx-wifi skills__icon'></i>
+                        <span class="skills__name">Network Engineer</span>
+                    </div>
+                    <div class="skills__bar skills__html"></div>
+                    <div>
+                        <span class="skills__percentage">95%</span>
+                    </div>
+                </div>
+
+                <div class="skills__data">
+                    <div class="skills__names">
+                        <i class='bx bx-server skills__icon'></i>
+                        <span class="skills__name">System Administrator</span>
+                    </div>
+                    <div class="skills__bar skills__css"></div>
+                    <div>
+                        <span class="skills__percentage">85%</span>
+                    </div>
+                </div>
+
+                <div class="skills__data">
+                    <div class="skills__names">
+                        <i class='bx bxs-car-garage skills__icon'></i>
+                        <span class="skills__name">Otomotif</span>
+                    </div>
+                    <div class="skills__bar skills__js"></div>
+                    <div>
+                        <span class="skills__percentage">100%</span>
+                    </div>
+                </div>
+
+                <div class="skills__data">
+                    <div class="skills__names">
+                        <i class='bx bxs-paint skills__icon'></i>
+                        <span class="skills__name">Rakit Motor</span>
+                    </div>
+                    <div class="skills__bar skills__ux"></div>
+                    <div>
+                        <span class="skills__percentage">85%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div>              
+                <img src="assets/img/poto3.jpg" alt="" class="skills__img">
+            </div>
+        </div>
+    </section>
+
+    <!--===== WORK (scrollable dengan tombol) =====-->
+    <section class="work section" id="work">
+        <h2 class="section-title">Work</h2>
+
+        <div class="work__scroll-wrapper">
+            <button class="scroll-btn scroll-btn-left"><i class='bx bx-chevron-left'></i></button>
+            <div class="work__container scroll-container" id="workScroll">
+                <a href="#" class="work__img"><img src="assets/img/work1.webp" alt=""></a>
+                <a href="#" class="work__img"><img src="assets/img/work2.webp" alt=""></a>
+                <a href="#" class="work__img"><img src="assets/img/work3.webp" alt=""></a>
+                <a href="#" class="work__img"><img src="assets/img/work4.webp" alt=""></a>
+                <a href="#" class="work__img"><img src="assets/img/work5.webp" alt=""></a>
+            <button class="scroll-btn scroll-btn-right"><i class='bx bx-chevron-right'></i></button>
+        </div>
+    </section>
+
+    <!--===== CONTACT =====-->
+    <section class="contact section" id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact__container bd-grid">
+        <form action="" class="modern-contact">
+
+            <div class="input-group">
+                <i class='bx bx-user'></i>
+                <input type="text" placeholder="Your Name" required>
+            </div>
+
+            <div class="input-group">
+                <i class='bx bx-envelope'></i>
+                <input type="email" placeholder="Email Address" required>
+            </div>
+
+            <div class="input-group textarea">
+                <i class='bx bx-message-rounded'></i>
+                <textarea placeholder="Your Message" required></textarea>
+            </div>
+
+            <button type="submit" class="button modern-btn">
+                <i class='bx bx-send'></i> Send Message
+            </button>
+
+        </form>
+    </div>
+</section>
+
+<!--===== FOOTER =====-->
+<footer class="footer">
+    <p class="footer__title">Azka alghifari suwarman</p>
+    <div class="footer__social">
+        <a href="#" class="footer__icon"><i class='bx bxl-facebook' ></i></a>
+        <a href="#" class="footer__icon"><i class='bx bxl-instagram' ></i></a>
+        <a href="#" class="footer__icon"><i class='bx bxl-twitter' ></i></a>
+    </div>
+    <p class="footer__copy">&#169; Bedimcode. All rigths reserved</p>
+</footer>
+
+<!--===== SCROLL REVEAL =====-->
+<script src="https://unpkg.com/scrollreveal"></script>
+
+<!--===== MAIN JS =====-->
+<script src="assets/js/main.js"></script>
+
+<script>
+// Script tombol scroll Work
+const scrollContainer = document.getElementById('workScroll');
+document.querySelector('.scroll-btn-left').addEventListener('click', () => {
+    scrollContainer.scrollBy({ left: -300, behavior: 'smooth' });
+});
+document.querySelector('.scroll-btn-right').addEventListener('click', () => {
+    scrollContainer.scrollBy({ left: 300, behavior: 'smooth' });
+});
+</script>
+</body>
+</html>
